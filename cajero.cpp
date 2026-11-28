@@ -14,8 +14,7 @@ int main() {
     double saldos[3]   = {500000, 800000, 200000};
 
     int tarjeta, pin, usuario = -1, intentos = 0;
-
-    // Login: maximo 3 intentos
+    
     do {
         cout << "Tarjeta: ";
         cin >> tarjeta;
@@ -41,8 +40,7 @@ int main() {
     }
 
     cout << endl << "Bienvenido(a), " << nombres[usuario] << "!" << endl;
-
-    // Menu
+    
     int opcion;
     do {
         mostrarMenu();
